@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Ноутбук",    "price": 999, "inStock": true  },
+  { "id": 2, "name": "Мышь",       "price": 25,  "inStock": false },
+  { "id": 3, "name": "Клавиатура", "price": 75,  "inStock": true  },
+  { "id": 4, "name": "Монитор",    "price": 350, "inStock": true  },
+  { "id": 5, "name": "Наушники",   "price": 120, "inStock": false }
+]

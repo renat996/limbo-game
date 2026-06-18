@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JS Задания</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>JS Задания</h1>
+
+  <h2>Задание 1 — Извлечение чисел</h2>
+  <input type="text" id="t1-input" value="a1fg5hj6" />
+  <button onclick="runTask1()">Извлечь</button>
+  <p id="t1-output"></p>
+
+  <hr/>
+
+  <h2>Задание 2 — Числа Фибоначчи</h2>
+  <button onclick="runTask2()">Запустить</button>
+  <button onclick="stopTask2()">Стоп</button>
+  <p id="t2-output"></p>
+
+  <hr/>
+
+  <h2>Задание 3 — Fetch заголовки товаров</h2>
+  <button onclick="runTask3()">Загрузить</button>
+  <pre id="t3-output"></pre>
+
+  <hr/>
+
+  <h2>Задание 4 — Делегирование событий</h2>
+  <div id="t4-btns">
+    <button data-color="red">red</button>
+    <button data-color="green">green</button>
+    <button data-color="blue">blue</button>
+    <button data-color="yellow">yellow</button>
+    <button data-color="purple">purple</button>
+  </div>
+
+  <hr/>
+
+  <h2>Задание 5 — Меню с classList</h2>
+  <button onclick="toggleMenu()">Открыть меню</button>
+  <ul id="t5-menu" style="display:none;">
+    <li>Главная</li>
+    <li>О нас</li>
+    <li>Услуги</li>
+    <li>Портфолио</li>
+    <li>Контакты</li>
+  </ul>
+
+  <hr/>
+
+  <h2>Задание 6 — Счётчик до 100</h2>
+  <button onclick="startCounter()">Старт</button>
+  <button onclick="resetCounter()">Сброс</button>
+  <h1 id="t6-counter">0</h1>
+
+  <hr/>
+
+  <h2>Задание 7 — Товары из products.json</h2>
+  <div id="t7-grid"></div>
+
+  <hr/>
+
+  <h2>Задание 8 — Магазин с поиском</h2>
+  <button onclick="runTask8()">Загрузить</button>
+  <input type="text" id="t8-search" placeholder="Поиск..." oninput="filterShop(this.value)" />
+  <div id="t8-grid"></div>
+
+  <script src="./java.js"></script>
+</body>
+</html>
